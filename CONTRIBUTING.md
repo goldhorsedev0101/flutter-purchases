@@ -1,8 +1,11 @@
 ## Contributing
 
+
 #### 1. Create an issue to make sure its something that should be done.
 
 Before submitting a Github issue, please make sure to
+
+
 
 - Search for [existing Github issues](https://github.com/RevenueCat/purchases-flutter/issues)
 - Review our [Help Center](https://support.revenuecat.com/hc/en-us)
